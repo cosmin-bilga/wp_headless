@@ -1,0 +1,110 @@
+.blog-articles {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: lightgray;
+}
+
+.blog-article {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  border-bottom: 2px solid gray;
+}
+
+.blog-article > h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  text-decoration: underline;
+  color: rgb(50, 2, 95);
+}
+
+.blog-article-content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding: 0.25rem;
+  border-radius: 10px;
+}
+
+.wp-block-image {
+  width: 80%;
+  aspect-ratio: auto;
+  padding: 2rem;
+}
+
+.wp-block-image > img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 25px;
+  box-shadow: 2px 2px 4px gray;
+}
+
+.blog-article-content > p {
+  text-indent: 2rem;
+  width: 80%;
+}
+
+.wp-block-comments {
+  border-top: 1px solid gray;
+  width: 100%;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.wp-block-comments > h3 {
+  font-size: 1.25rem;
+  text-decoration: underline;
+}
+
+.wp-block-table {
+  border: 1px solid black;
+  text-align: center;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.wp-block-table td,
+th {
+  border: 1px solid black;
+  padding: 0.25rem;
+}
+
+.wp-block-table tr:nth-child(even) {
+  background-color: rgb(183, 183, 183);
+}
+
+.wp-block-table thead tr {
+  background-color: rgb(183, 183, 183);
+}
+
+form input,
+textarea {
+  border: 1px solid gray;
+  margin: 2px;
+}
+
+input[type="submit"] {
+  color: white;
+  background-color: gray;
+  padding: 0.25rem;
+  border: none;
+  border-radius: 10px;
+}
+
+.comment-reply-link {
+  display: none;
+}
+
+/* HIDE COMMENT MARKER */
+li::marker {
+  content: "";
+}
