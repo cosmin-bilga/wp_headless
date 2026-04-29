@@ -31,8 +31,30 @@ nav a {
   justify-content: center;
   padding: 0.1rem;
   width: 100%;
+  /*  background: linear-gradient(
+    to bottom,
+    rgb(192, 192, 192),
+    rgb(240, 240, 240)
+  ); */
+  background-color: red;
+  color: white;
+  transition: all 300ms ease-out;
+}
+
+nav a::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.253), white);
 }
 
 nav a:hover {
-  background-color: gray;
+  outline: 1px solid rgba(128, 128, 128, 0.404);
+  /*   background: linear-gradient(
+    to bottom,
+    rgb(255, 255, 255),
+    rgb(240, 240, 240)
+  ); */
+  font-weight: bold;
+  background-color: white;
 }

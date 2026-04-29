@@ -1,3 +1,21 @@
-body {
-  width: 100%;
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  min-height: 600px;
+  background-color: white;
+  width: 70%;
+  margin-left: 15%;
+  min-height: calc(100vh - 60px);
+  padding: 0.2rem;
+}
+
+h1 {
+  margin: 3rem;
+  text-shadow: 2px 2px 4px gray;
+}
+
+p {
+  font-weight: 500;
+  font-size: 1.25rem;
 }
